@@ -1,0 +1,12 @@
+{
+  "name": "iskcon-temple-management-system",
+  "version": "1.0.0",
+  "description": "ISKCON Temple Management System",
+  "scripts": {
+    "start": "concurrently \"npm run dev --prefix frontend\" \"cd backend && ./mvnw spring-boot:run\"",
+    "start:windows": "concurrently \"npm run dev --prefix frontend\" \"cd backend && mvnw.cmd spring-boot:run\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
